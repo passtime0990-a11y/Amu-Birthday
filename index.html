@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy 18th Amu ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- WORDLE -->
+<div id="screen-wordle" class="screen">
+  <h1>WORDLE FOR YOUR DAY</h1>
+  <div id="board"></div>
+
+  <input id="guessInput" maxlength="5" autofocus />
+  <button onclick="submitGuess()">Enter</button>
+  <p id="feedback"></p>
+</div>
+
+<!-- PHOTOS 1 -->
+<div id="screen-photos-1" class="screen hidden">
+  <h2>Peak Amu ❤️❤️❤️❤️❤️</h2>
+  <div class="photos large" id="photos1"></div>
+  <button onclick="goToConnections()">Next</button>
+</div>
+
+<!-- CONNECTIONS -->
+<div id="screen-connections" class="screen hidden">
+  <h2>Connections </h2>
+  <div id="connectionsGrid" class="connections-grid"></div>
+  <button onclick="submitConnections()">Submit</button>
+  <p id="connectionsFeedback"></p>
+</div>
+
+<!-- PHOTOS 2 -->
+<div id="screen-photos-2" class="screen hidden">
+  <h2>More memories of peak you</h2>
+  <div class="photos large" id="photos2"></div>
+  <button onclick="goToGallery()">Go to full gallery</button>
+</div>
+
+<!-- FULL GALLERY -->
+<div id="screen-gallery" class="screen hidden">
+  <h2>HERE’S YOU OVER THE YEARS ❤️❤️❤️❤️❤️
+    I love you ❤️❤️
+  </h2>
+  <div class="photos" id="fullGallery"></div>
+</div>
+
+<script src="script.js"></script>
+<button id="skipGallery" class="hidden" onclick="goToGallery()">Skip to gallery</button>
+
+</body>
+</html>
